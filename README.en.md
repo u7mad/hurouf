@@ -1,11 +1,11 @@
 <p align="center"><img src="Docs/images/hurouf.png" width="86" height="86" alt="Hurouf · حُروف"></p>
 <h1 align="center">Hurouf · حُروف</h1>
 <p align="center"><strong>A font manager for Arabic and Latin type on macOS and Windows</strong></p>
-<p align="center"><a href="README.md#arabic"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1">1.10.1 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
+<p align="center"><a href="README.md#arabic"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1">1.0.0 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
 
 Type a headline once to see it across your font collection. Found a typeface in a screenshot? Select a line, compare local matches, then try an English companion and save the pair for your project.
 
-<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-macOS-arm64.zip">Download for Mac · Apple silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-Windows-x64.zip">Download for Windows · x64</a></strong></p>
+<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-macOS-arm64.zip">Download for Mac · Apple silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-Windows-x64.zip">Download for Windows · x64</a></strong></p>
 
 ![Arabic preview text across six families in the Hurouf library](Docs/images/library-en.png)
 
@@ -16,7 +16,7 @@ Explore **95 families across 267 font files** offline, without an account. Impor
 - **Mac with Apple silicon** · Requires macOS 13 or later. Extract the ZIP and move `Hurouf.app` to Applications.
 - **Windows x64** · Extract the entire ZIP into a permanent location. Open `Hurouf.exe` inside the Hurouf folder and keep the neighboring files together.
 
-This beta is not notarized by Apple. The portable Windows app has no publisher signature. Your system may show a warning. Use the packages on the [release page](https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1) and check their [SHA-256 hashes](https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/SHA256SUMS.txt). Make a backup in Settings before bulk repairs.
+This beta is not notarized by Apple. The portable Windows app has no publisher signature. Your system may show a warning. Use the packages on the [release page](https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1) and check their [SHA-256 hashes](https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/SHA256SUMS-1.0.0-beta.1.txt). Make a backup in Settings before bulk repairs.
 
 ## Find a font from an image
 

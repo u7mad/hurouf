@@ -2,11 +2,11 @@
 <a name="english"></a>
 <h1 align="center">Hurouf · حُروف</h1>
 <p align="center"><strong>A font manager for Arabic and Latin type on macOS and Windows</strong></p>
-<p align="center"><a href="#arabic"><strong>العربية ↓</strong></a> · <a href="Docs/guide-ar.md">الدليل العربي</a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1">1.10.1 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
+<p align="center"><a href="#arabic"><strong>العربية ↓</strong></a> · <a href="Docs/guide-ar.md">الدليل العربي</a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1">1.0.0 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
 
 Type a headline once to see it across your font collection. Found a typeface in a screenshot? Select a line, compare local matches, then try an English companion and save the pair for your project.
 
-<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-macOS-arm64.zip">Download for Mac · Apple silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-Windows-x64.zip">Download for Windows · x64</a></strong></p>
+<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-macOS-arm64.zip">Download for Mac · Apple silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-Windows-x64.zip">Download for Windows · x64</a></strong></p>
 
 ![Arabic preview text across six families in the Hurouf library](Docs/images/library-en.png)
 
@@ -17,7 +17,7 @@ Explore **95 families across 267 font files** offline, without an account. Impor
 - **Mac with Apple silicon** · Requires macOS 13 or later. Extract the ZIP and move `Hurouf.app` to Applications.
 - **Windows x64** · Extract the entire ZIP into a permanent location. Open `Hurouf.exe` inside the Hurouf folder and keep the neighboring files together.
 
-This beta is not notarized by Apple. The portable Windows app has no publisher signature. Your system may show a warning. Use the packages on the [release page](https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1) and check their [SHA-256 hashes](https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/SHA256SUMS.txt). Make a backup in Settings before bulk repairs.
+This beta is not notarized by Apple. The portable Windows app has no publisher signature. Your system may show a warning. Use the packages on the [release page](https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1) and check their [SHA-256 hashes](https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/SHA256SUMS-1.0.0-beta.1.txt). Make a backup in Settings before bulk repairs.
 
 ## Find a font from an image
 
@@ -64,13 +64,13 @@ This repository hosts downloads, documentation and feedback. See [font sources a
 
 <a name="arabic"></a>
 <h1 align="center" dir="rtl">حُروف · مدير خطوط للماك وويندوز</h1>
-<p align="center"><a href="#english"><strong>English ↑</strong></a> · <a href="Docs/guide-ar.md">دليل الاستخدام</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1">1.10.1 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">إرسال ملاحظة</a></p>
+<p align="center"><a href="#english"><strong>English ↑</strong></a> · <a href="Docs/guide-ar.md">دليل الاستخدام</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1">1.0.0 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">إرسال ملاحظة</a></p>
 
 <div dir="rtl">
 
 اكتب عنوان تصميمك مرة واحدة وشاهده بخطوط مختلفة جنبًا إلى جنب. إذا أعجبك خط في صورة، حدّد السطر وابحث عن أقرب نتيجة بين خطوطك. بعدها جرّب معه خطًا إنجليزيًا واحفظهما للمشروع.
 
-<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-macOS-arm64.zip">تنزيل الماك · Apple Silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/Hurouf-1.10.1-beta.1-Windows-x64.zip">تنزيل ويندوز · x64</a></strong></p>
+<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-macOS-arm64.zip">تنزيل الماك · Apple Silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-Windows-x64.zip">تنزيل ويندوز · x64</a></strong></p>
 
 ![مكتبة حروف تعرض جملة «لكلّ حرف حكاية» في ست عائلات مختلفة](Docs/images/library-ar.png)
 
@@ -81,7 +81,7 @@ This repository hosts downloads, documentation and feedback. See [font sources a
 - **ماك بمعالج Apple Silicon** · يتطلب macOS 13 أو أحدث. فكّ الضغط وانقل `Hurouf.app` إلى «التطبيقات».
 - **ويندوز x64** · فكّ ضغط المجلد كاملًا في مكان ثابت وافتح `Hurouf.exe`. احتفظ بالملفات المجاورة معه.
 
-هذه نسخة تجريبية. لم توثّقها Apple بعد، ونسخة ويندوز بلا توقيع ناشر، فممكن يظهر تنبيه عند الفتح. نزّل الحزمة المناسبة من [صفحة الإصدار](https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1) وراجع [بصمات الملفات](https://github.com/u7mad/hurouf/releases/download/v1.10.1-beta.1/SHA256SUMS.txt). خذ نسخة احتياطية من الإعدادات قبل أي إصلاح جماعي.
+هذه نسخة تجريبية. لم توثّقها Apple بعد، ونسخة ويندوز بلا توقيع ناشر، فممكن يظهر تنبيه عند الفتح. نزّل الحزمة المناسبة من [صفحة الإصدار](https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1) وراجع [بصمات الملفات](https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/SHA256SUMS-1.0.0-beta.1.txt). خذ نسخة احتياطية من الإعدادات قبل أي إصلاح جماعي.
 
 ## من الصورة إلى الخط
 
