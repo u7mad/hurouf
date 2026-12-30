@@ -6,7 +6,7 @@
 
 Type a headline once to see it across your font collection. Found a typeface in a screenshot? Select a line, compare local matches, then try an English companion and save the pair for your project.
 
-<p align="center"><strong>Download　<a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac-Setup.pkg">Mac · Apple Silicon</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe">Windows · x64</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe">Windows · ARM64</a></strong></p>
+<p align="center"><strong>Download　<a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac.dmg">Mac · Apple Silicon · DMG</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe">Windows · x64</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe">Windows · ARM64</a></strong></p>
 
 ![Arabic preview text across six families in the Hurouf library](Docs/images/library-en.png)
 
@@ -16,12 +16,12 @@ Preview **95 families across 267 font files** offline without an account. Import
 
 The [font library on GitHub](https://github.com/u7mad/hurouf/tree/library) contains all 267 originals. The app includes five required fonts and lightweight previews of the other 262. Browsing uses local previews. When you install, export or open **Glyphs** or **OpenType**, Hurouf downloads the files it needs, verifies their SHA-256 hashes and keeps them for offline use.
 
-- **Apple Silicon Mac** · Requires macOS 13 or later. Open the `.pkg` installer, then launch Hurouf from Applications.
+- **Apple Silicon Mac** · Requires macOS 13 or later. If upgrading, quit Hurouf completely first (⌘ Q). Double-click the DMG to mount it, drag **Hurouf** into **Applications** and choose **Replace** if prompted. Eject the disk image and open Hurouf from Applications.
 - **Windows** · Run the x64 installer for Intel or AMD processors, or the ARM64 installer for Windows on Arm.
 
-**Upgrading from Beta 1?** Quit Hurouf and run the new installer once. Your library and settings carry over.
+**Upgrading from Beta 1?** Quit Hurouf and install Beta 2 manually once. Your library and settings carry over.
 
-The beta installers are unsigned, so macOS or Windows may show a warning. Compare your installer’s SHA-256 hash with the value in the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
+The Mac disk image and Windows installers are unsigned. The Mac app has an ad hoc signature and has not been notarized by Apple. Your system may show a warning. Compare the download’s SHA-256 hash with the value in the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
 
 ## Find a font from an image
 
@@ -58,7 +58,7 @@ Open a family to browse glyphs, try supported **OpenType** features and find vis
 
 ## Support and privacy
 
-Images and preview text stay on your device. On Mac and Windows, Beta 2 checks GitHub daily for updates, including pre-releases. Hurouf verifies `Hurouf-updates.json`. Choose **Download**, then open the installer when ready.
+Images and preview text stay on your device. On Mac and Windows, Beta 2 checks GitHub daily for updates, including pre-releases. Hurouf verifies `Hurouf-updates.json`. Choose **Download**, then open the Mac disk image or Windows installer.
 
 The [full guide](Docs/guide-en.md) covers backups, recovery and troubleshooting. To [report a problem](https://github.com/u7mad/hurouf/issues/new/choose), include your OS and steps to reproduce. Remove private paths and client information.
 
@@ -74,7 +74,7 @@ This repository hosts downloads, the [font library](https://github.com/u7mad/hur
 
 اكتب عنوان تصميمك مرة واحدة وشاهده بخطوط مختلفة جنبًا إلى جنب. إذا أعجبك خط في صورة، حدّد السطر وابحث عن أقرب نتيجة بين خطوطك. بعدها جرّب معه خطًا إنجليزيًا واحفظهما للمشروع.
 
-<p align="center"><strong>تنزيل　<a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac-Setup.pkg">ماك · Apple Silicon</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe">ويندوز · x64</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe">ويندوز · ARM64</a></strong></p>
+<p align="center"><strong>تنزيل　<a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac.dmg">ماك · Apple Silicon · DMG</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe">ويندوز · x64</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe">ويندوز · ARM64</a></strong></p>
 
 ![مكتبة حروف تعرض جملة «لكلّ حرف حكاية» في ست عائلات مختلفة](Docs/images/library-ar.png)
 
@@ -84,12 +84,12 @@ This repository hosts downloads, the [font library](https://github.com/u7mad/hur
 
 تضمّ [مكتبة الخطوط على GitHub](https://github.com/u7mad/hurouf/tree/library) كل الملفات الأصلية. يأتي حروف بخمسة خطوط يحتاجها التطبيق ومعاينات خفيفة للملفات الـ٢٦٢ الأخرى. لا ينزّل حروف خطوطًا أثناء التصفّح. عند التثبيت أو الحفظ أو فتح **المحارف والرموز** أو **خصائص OpenType**، ينزّل الملفات المطلوبة ويتحقّق من بصمة SHA-256 لكل ملف ويحتفظ به على جهازك للاستخدام دون إنترنت.
 
-- **ماك بمعالج Apple Silicon** · يتطلّب macOS 13 أو أحدث. افتح ملف التثبيت `.pkg` ثم شغّل حروف من مجلّد «التطبيقات».
+- **ماك بمعالج Apple Silicon** · يتطلّب macOS 13 أو أحدث. عند التحديث، أنهِ تشغيل حروف بالكامل أولًا (⌘ Q). انقر مرتين على ملف DMG لفتح القرص، ثم اسحب **Hurouf** إلى مجلّد **التطبيقات** واختر **استبدال** إذا طُلب منك ذلك. أخرج القرص وافتح حروف من مجلّد التطبيقات.
 - **ويندوز** · شغّل مثبّت x64 لمعالجات Intel وAMD أو مثبّت ARM64 لأجهزة ويندوز بمعالج Arm.
 
-**تستخدم Beta 1؟** أغلق حروف وشغّل المثبّت الجديد يدويًا مرة واحدة. تبقى مكتبتك وإعداداتك محفوظة.
+**تستخدم Beta 1؟** أغلق حروف وثبّت Beta 2 يدويًا مرة واحدة. تبقى مكتبتك وإعداداتك محفوظة.
 
-قد يظهر تحذير على الماك أو ويندوز لأن المثبّتات التجريبية لا تحمل توقيع ناشر معتمدًا لدى النظام. قارن بصمة SHA-256 للملف الذي نزّلته بالبصمة المنشورة في [ملاحظات الإصدار](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
+ملفات التنزيل الثلاثة غير موقّعة. يحمل تطبيق الماك توقيعًا محليًا (ad hoc) ولم توثّقه Apple. قد يعرض النظام تحذيرًا. قارن بصمة SHA-256 للملف الذي نزّلته بالبصمة في [ملاحظات الإصدار](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
 
 ## من الصورة إلى الخط
 
@@ -126,7 +126,7 @@ This repository hosts downloads, the [font library](https://github.com/u7mad/hur
 
 ## الدعم والخصوصية
 
-تبقى الصور ونصوص المعاينة على جهازك. يفحص حروف تحديثات الماك وويندوز يوميًا على GitHub، بما فيها الإصدارات التجريبية. يتحقّق من ملف التحديثات `Hurouf-updates.json`، وتختار أنت **تنزيل** ثم تفتح المثبّت عندما تكون مستعدًا.
+تبقى الصور ونصوص المعاينة على جهازك. يفحص حروف تحديثات الماك وويندوز يوميًا على GitHub، بما فيها الإصدارات التجريبية. يتحقّق من ملف التحديثات `Hurouf-updates.json`. اختر **تنزيل** ثم افتح ملف DMG للماك أو مثبّت ويندوز.
 
 راجع [الدليل الكامل](Docs/guide-ar.md) للنسخ الاحتياطي والاستعادة وحل المشاكل. عند [الإبلاغ عن مشكلة](https://github.com/u7mad/hurouf/issues/new/choose) اذكر نظامك وخطوات تكرارها وأخفِ بيانات العميل والمسارات الشخصية.
 

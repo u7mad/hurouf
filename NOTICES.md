@@ -13,7 +13,7 @@ See the packaged `SOURCES.md` for family and designer credits. Font licenses are
 
 ## Software
 
-All three installers retain third-party notices. The application resources are under `Hurouf.app/Contents/Resources/app` on macOS and `Hurouf/resources/app` on Windows.
+The Mac app and both Windows builds retain third-party notices. The application resources are under `Hurouf.app/Contents/Resources/app` on macOS and `Hurouf/resources/app` on Windows.
 
 | Component | Notices and acknowledgments |
 | --- | --- |
@@ -38,7 +38,7 @@ All three installers retain third-party notices. The application resources are u
 
 ## مكوّنات البرنامج
 
-تحتفظ حزم التثبيت الثلاث بإشعارات المكوّنات المذكورة في الجدول أعلاه. تجد موارد التطبيق في `Hurouf.app/Contents/Resources/app` على الماك وفي `Hurouf/resources/app` على ويندوز.
+يحتفظ تطبيق الماك وإصدارا ويندوز بإشعارات المكوّنات المذكورة في الجدول أعلاه. تجد موارد التطبيق في `Hurouf.app/Contents/Resources/app` على الماك وفي `Hurouf/resources/app` على ويندوز.
 
 </div>
 

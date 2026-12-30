@@ -6,11 +6,13 @@ To try a typeface without changing your installed fonts, open **Library** in the
 
 ## First launch
 
-- **Mac** · Open the [Apple Silicon installer](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac-Setup.pkg) on macOS 13 or later. Launch Hurouf from Applications.
+- **Apple Silicon Mac** · Requires macOS 13 or later. If upgrading, quit Hurouf completely first (⌘ Q). Double-click [the DMG](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac.dmg) to mount it, drag **Hurouf** into **Applications** and choose **Replace** if prompted. Eject the disk image and open Hurouf from Applications.
 - **Windows** · Run the installer for your processor. Choose [x64](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe) for Intel or AMD and [ARM64](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe) for Windows on Arm.
 - In **Settings**, choose **App language**, appearance, preview size and grid or list view. To try imported fonts in Hurouf first, turn off **Install on import** before adding files.
 
-**Coming from Beta 1?** Quit Hurouf and run the new installer manually once. Your existing library and settings are preserved. The installers are unsigned, so your system may show a warning. Check the installer’s SHA-256 hash against the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
+**Upgrading from Beta 1?** Quit Hurouf and install Beta 2 manually once. Your library and settings carry over.
+
+The Mac disk image and Windows installers are unsigned. The Mac app has an ad hoc signature and has not been notarized by Apple. Your system may show a warning. Compare the download’s SHA-256 hash with the value in the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
 
 Press **⌘ K** on Mac or **Ctrl + K** on Windows to search for a family or tool in Arabic or English. Use the arrow keys and **Enter** to open a result, or **Esc** to close the palette.
 
@@ -92,7 +94,7 @@ Archiving keeps recovery data on this device and may not free disk space. Use **
 | Save font files in folders | **Save entire library** downloads missing originals and exports all library families regardless of filters. **Save results** exports only filtered library families. Device-only files are excluded. |
 | Move the library to another computer | Restore what you need from Trash and import any device-only fonts you want to keep. In **Settings → Backups**, choose **Create backup**. This downloads any missing originals. Store the unencrypted `.hurouf` file on a separate drive. |
 | Restore a backup | Choose **Restore from file…**. Review the date, contents and which settings will change. It includes library fonts, favorites, projects, saved pairs and settings. Restored projects start inactive. Install fonts separately. Device registrations and local undo history do not transfer. |
-| Update Hurouf | On Mac and Windows, Beta 2 checks GitHub daily, including pre-releases. Hurouf verifies the update manifest `Hurouf-updates.json`. Choose **Download**, then open the installer. You can also use [GitHub Releases](https://github.com/u7mad/hurouf/releases). |
+| Update Hurouf | On Mac and Windows, Beta 2 checks GitHub daily, including pre-releases. Hurouf verifies the update manifest `Hurouf-updates.json`. Choose **Download**, then follow the Mac or Windows steps above. You can also use [GitHub Releases](https://github.com/u7mad/hurouf/releases). |
 
 Keep accompanying license files with fonts you share and check each font's terms before modifying or redistributing it.
 
