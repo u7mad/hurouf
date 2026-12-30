@@ -1,16 +1,16 @@
-name: اقتراح لتحسين حروف · Feature request
-description: شاركنا ما تريد تنفيذه · Describe a task you want to accomplish
+name: Feature request · اقتراح لتحسين حروف
+description: Describe a task you want to accomplish · شاركنا ما تريد تنفيذه
 body:
   - type: textarea
     id: need
     attributes:
-      label: ما الذي تحاول عمله؟ · What are you trying to do?
-      description: احذف أي بيانات شخصية قبل النشر · Remove private information before posting.
+      label: What are you trying to do? · ما الذي تحاول عمله؟
+      description: Remove private information before posting. · احذف أي بيانات شخصية قبل النشر.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: كيف يساعدك حروف؟ · How could Hurouf help?
+      label: How could Hurouf help? · كيف يساعدك حروف؟
     validations:
       required: true

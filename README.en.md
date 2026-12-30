@@ -1,22 +1,26 @@
 <p align="center"><img src="Docs/images/hurouf.png" width="86" height="86" alt="Hurouf · حُروف"></p>
 <h1 align="center">Hurouf · حُروف</h1>
 <p align="center"><strong>A font manager for Arabic and Latin type on macOS and Windows</strong></p>
-<p align="center"><a href="README.md#arabic"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1">1.0.0 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
+<p align="center"><a href="README.md#arabic"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2">1.0.1 Beta 2</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
 
 Type a headline once to see it across your font collection. Found a typeface in a screenshot? Select a line, compare local matches, then try an English companion and save the pair for your project.
 
-<p align="center"><strong><a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-macOS-arm64.zip">Download for Mac · Apple silicon</a>　 ◇　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/Hurouf-1.0.0-beta.1-Windows-x64.zip">Download for Windows · x64</a></strong></p>
+<p align="center"><strong>Download　<a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac-Setup.pkg">Mac · Apple Silicon</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe">Windows · x64</a>　 ·　 <a href="https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe">Windows · ARM64</a></strong></p>
 
 ![Arabic preview text across six families in the Hurouf library](Docs/images/library-en.png)
 
 ## Get started
 
-Explore **95 families across 267 font files** offline, without an account. Import your own fonts or switch to **Device fonts** to see what your other apps can use. **All sources** brings both libraries into one view.
+Preview **95 families across 267 font files** offline without an account. Import your own fonts, switch to **Device fonts** or view both under **All sources**.
 
-- **Mac with Apple silicon** · Requires macOS 13 or later. Extract the ZIP and move `Hurouf.app` to Applications.
-- **Windows x64** · Extract the entire ZIP into a permanent location. Open `Hurouf.exe` inside the Hurouf folder and keep the neighboring files together.
+The [font library on GitHub](https://github.com/u7mad/hurouf/tree/library) contains all 267 originals. The app includes five required fonts and lightweight previews of the other 262. Browsing uses local previews. When you install, export or open **Glyphs** or **OpenType**, Hurouf downloads the files it needs, verifies their SHA-256 hashes and keeps them for offline use.
 
-This beta is not notarized by Apple. The portable Windows app has no publisher signature. Your system may show a warning. Use the packages on the [release page](https://github.com/u7mad/hurouf/releases/tag/v1.0.0-beta.1) and check their [SHA-256 hashes](https://github.com/u7mad/hurouf/releases/download/v1.0.0-beta.1/SHA256SUMS-1.0.0-beta.1.txt). Make a backup in Settings before bulk repairs.
+- **Apple Silicon Mac** · Requires macOS 13 or later. Open the `.pkg` installer, then launch Hurouf from Applications.
+- **Windows** · Run the x64 installer for Intel or AMD processors, or the ARM64 installer for Windows on Arm.
+
+**Upgrading from Beta 1?** Quit Hurouf and run the new installer once. Your library and settings carry over.
+
+The beta installers are unsigned, so macOS or Windows may show a warning. Compare your installer’s SHA-256 hash with the value in the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
 
 ## Find a font from an image
 
@@ -32,7 +36,7 @@ Preview a title in both languages at the size you plan to use. Choose a harmonio
 
 ## Install fonts and organize projects
 
-Select families or individual styles, then review the files ready to install. If 40 out of 170 files are already active and all the others qualify, Hurouf installs the remaining 130. Review skipped files and undo the last batch under **Installations**. Use **Save entire library** to export font files to a folder.
+Select families or styles and review the downloads and skipped files before installing. If 40 of 170 files are already active and the rest qualify, Hurouf installs the remaining 130. Undo the last batch under **Installations**. **Save entire library** exports the library to a folder. A full export or backup downloads all missing originals.
 
 ![Reviewing a batch before installing selected fonts](Docs/images/batch-en.png)
 
@@ -53,10 +57,10 @@ Open a family to browse glyphs, try supported **OpenType** features and find vis
 
 ## Support and privacy
 
-Image matching and preview text stay on your device. The Mac update checker contacts GitHub for stable releases. Check [Releases](https://github.com/u7mad/hurouf/releases) manually for new betas.
+Images and preview text stay on your device. On Mac and Windows, Beta 2 checks GitHub daily for updates, including pre-releases. Hurouf verifies `Hurouf-updates.json`. Choose **Download**, then open the installer when ready.
 
 The [full guide](Docs/guide-en.md) covers backups, recovery and troubleshooting. To [report a problem](https://github.com/u7mad/hurouf/issues/new/choose), include your OS and steps to reproduce. Remove private paths and client information.
 
-This repository hosts downloads, documentation and feedback. See [font sources and component notices](NOTICES.md) for separate font and software credits.
+This repository hosts downloads, the [font library](https://github.com/u7mad/hurouf/tree/library), documentation and feedback. See [font sources and component notices](NOTICES.md) for credits and license information.
 
 <p align="center">Made by A7MAD · <a href="https://github.com/u7mad">GitHub</a> · <a href="https://x.com/u7madx">X</a></p>

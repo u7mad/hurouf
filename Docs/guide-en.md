@@ -1,4 +1,4 @@
-# Hurouf user guide · Beta
+# Hurouf user guide · 1.0.1 Beta 2
 
 [Home](../README.en.md) · [الدليل بالعربية](guide-ar.md) · [Releases](https://github.com/u7mad/hurouf/releases)
 
@@ -6,9 +6,11 @@ To try a typeface without changing your installed fonts, open **Library** in the
 
 ## First launch
 
-- **macOS on Apple silicon** — Extract the Mac ZIP, move `Hurouf.app` to Applications and open it there.
-- **Windows x64** — Extract the entire ZIP. Put the **Hurouf** folder in a permanent location and open `Hurouf.exe` inside it. Keep the adjacent files and folders together. Choose this location before enabling **Open at login**.
+- **Mac** · Open the [Apple Silicon installer](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Mac-Setup.pkg) on macOS 13 or later. Launch Hurouf from Applications.
+- **Windows** · Run the installer for your processor. Choose [x64](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-x64-Setup.exe) for Intel or AMD and [ARM64](https://github.com/u7mad/hurouf/releases/download/v1.0.1-beta.2/Hurouf-1.0.1-beta.2-Windows-arm64-Setup.exe) for Windows on Arm.
 - In **Settings**, choose **App language**, appearance, preview size and grid or list view. To try imported fonts in Hurouf first, turn off **Install on import** before adding files.
+
+**Coming from Beta 1?** Quit Hurouf and run the new installer manually once. Your existing library and settings are preserved. The installers are unsigned, so your system may show a warning. Check the installer’s SHA-256 hash against the [release notes](https://github.com/u7mad/hurouf/releases/tag/v1.0.1-beta.2).
 
 Press **⌘ K** on Mac or **Ctrl + K** on Windows to search for a family or tool in Arabic or English. Use the arrow keys and **Enter** to open a result, or **Esc** to close the palette.
 
@@ -16,13 +18,17 @@ Press **⌘ K** on Mac or **Ctrl + K** on Windows to search for a family or tool
 
 | View | What you can do |
 | --- | --- |
-| **Library** | Expand the arrow to browse the bundled collections and **My fonts**, including imports and repaired copies. |
+| **Library** | Expand the arrow to browse the catalog and **My fonts**, including imports and repaired copies. |
 | **Device fonts** | Check fonts available to your account. Choose **Refresh** after changes in another app. |
 | **All sources** | Browse library and device fonts in one list. Check the source before making changes. |
 | **Installations** | Check which files are active, paused, merged or awaiting review. |
 | **Favorites** and **Recent** | Return to saved families or the last 20 families viewed in Hurouf on this device. |
 
-Drop font files, a folder or a ZIP into Hurouf. The library accepts TTF, OTF, TTC, OTC, WOFF and WOFF2. Web fonts are for preview and export only. A variable font or collection can contain many styles in one file. Those styles share one installation.
+The [GitHub font library](https://github.com/u7mad/hurouf/tree/library) contains **95 families and 267 originals**. Five required fonts and 262 lightweight previews are included in the app. You can browse and type offline. A limited preview may omit characters that appear in the full font.
+
+**When does Hurouf download fonts?** Installing, exporting, opening **Glyphs** or trying **OpenType** fetches the originals needed for that action. Hurouf checks each file’s SHA-256 hash and saves a local copy. Cancel a download at any time. Completed files stay on your device and are reused when you retry.
+
+Drop font files, a folder or an archive into Hurouf. The library accepts TTF, OTF, TTC, OTC, WOFF and WOFF2. Web fonts are for preview and export only. A variable font or collection can contain many styles in one file. Those styles share one installation.
 
 If **Downloads** monitoring is on, new discoveries appear for review. Choose **Library only**, **Install** or **Ignore** for each item. Monitoring alone leaves the library unchanged. Find dismissed items in **Ignored**.
 
@@ -30,7 +36,7 @@ If **Downloads** monitoring is on, new discoveries appear for review. Choose **L
 
 1. Open **Library**. Clear the search and filters for the entire library, or narrow the results to the families you want.
 2. Choose **Select** and then **Select all results**, or use **Pick styles** on a family card. Selections can persist across searches. Choose **Clear selection** before starting a different batch.
-3. Click the install button. In **Review installation**, check the number of eligible **files** and the reasons for skipped items. Confirm when the list looks right.
+3. Click the install button. **Review installation** shows how many files qualify, how many need downloading and why others were skipped. Confirm to download missing files and install the selection.
 4. Read the result. If you see **Some files were installed**, review the **Skipped due to errors** list. Note each affected filename and error code. Successful files stay installed.
 5. To reverse the latest batch, open **Installations** and choose **Undo last batch**. Check the filenames before confirming. Undo targets the files installed successfully in that batch.
 
@@ -83,16 +89,17 @@ Archiving keeps recovery data on this device and may not free disk space. Use **
 
 | Goal | Action |
 | --- | --- |
-| Save font files in folders | **Save entire library** includes library families even with filters applied. **Save results** exports only the filtered library families. Device-only files are excluded. |
-| Move the library to another computer | Restore anything you need from Trash and import any device-only files you want to keep. In **Settings → Backups**, choose **Create backup**. Store the unencrypted `.hurouf` file on a separate drive. |
+| Save font files in folders | **Save entire library** downloads missing originals and exports all library families regardless of filters. **Save results** exports only filtered library families. Device-only files are excluded. |
+| Move the library to another computer | Restore what you need from Trash and import any device-only fonts you want to keep. In **Settings → Backups**, choose **Create backup**. This downloads any missing originals. Store the unencrypted `.hurouf` file on a separate drive. |
 | Restore a backup | Choose **Restore from file…**. Review the date, contents and which settings will change. It includes library fonts, favorites, projects, saved pairs and settings. Restored projects start inactive. Install fonts separately. Device registrations and local undo history do not transfer. |
-| Get a newer beta | Check [GitHub Releases](https://github.com/u7mad/hurouf/releases) for your platform. The Mac update checker follows stable releases. Windows uses the portable package. Quit Hurouf before replacing the app or folder. |
+| Update Hurouf | On Mac and Windows, Beta 2 checks GitHub daily, including pre-releases. Hurouf verifies the update manifest `Hurouf-updates.json`. Choose **Download**, then open the installer. You can also use [GitHub Releases](https://github.com/u7mad/hurouf/releases). |
 
 Keep accompanying license files with fonts you share and check each font's terms before modifying or redistributing it.
 
 ## Troubleshooting
 
 - **A font is missing in a design app.** Check its activation in **Installations**, then reopen the design app. A saved or merged copy can still be library-only.
-- **Windows could not install a file.** Check that the ZIP was fully extracted. Review duplicate names, close apps using the font and retry the affected files. If recovery is pending, reopen Hurouf first and check the status before retrying.
+- **A download stopped.** Check your connection and free space, then retry. Hurouf reuses completed files. If a file fails verification, check for an app update.
+- **Windows could not install a font.** Review duplicate names, close apps using the font and retry the affected files. If recovery is pending, reopen Hurouf first and check the status before retrying.
 - **A scan is incomplete.** Open **Show reasons**. **Scan details** also identifies files that could be checked only for exact matches.
 - **A problem persists.** In [GitHub Issues](https://github.com/u7mad/hurouf/issues), include the Hurouf version, operating system, steps, expected and actual behavior, and any error code. Use **Copy error details** when available. Remove private paths and client information before posting.

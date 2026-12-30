@@ -1,35 +1,40 @@
-name: خلل في حروف · Bug report
-description: أخبرنا كيف ظهر الخلل على جهازك · Help us reproduce a problem
+name: Bug report · خلل في حروف
+description: Help us reproduce a problem · أخبرنا كيف ظهر الخلل على جهازك
 body:
   - type: markdown
     attributes:
       value: |
-        هذا بلاغ عام. أخفِ أسماء العملاء ومسارات الملفات. لا ترفق خطًا أو نسخة احتياطية.
         This report is public. Remove private paths and client details. Keep fonts and backups private.
+
+        هذا بلاغ عام. أخفِ أسماء العملاء ومسارات الملفات. لا ترفق خطًا أو نسخة احتياطية.
   - type: input
     id: version
     attributes:
-      label: إصدار حروف · Hurouf version
-      placeholder: 1.0.0 Beta 1
+      label: Hurouf version · إصدار حروف
+      placeholder: 1.0.1 Beta 2
     validations:
       required: true
   - type: input
     id: system
     attributes:
-      label: النظام والإصدار · Operating system and version
-      placeholder: macOS 15.6 arm64 / Windows 11 x64
+      label: Operating system, version and processor · النظام والإصدار والمعالج
+      placeholder: macOS 15.6 Apple Silicon / Windows 11 x64 / Windows 11 ARM64
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: خطوات تكرار المشكلة · Steps to reproduce
+      label: Steps to reproduce · خطوات تكرار المشكلة
+      description: |
+        For download issues, mention the action, font family and whether retrying helped.
+
+        إذا واجهت مشكلة في التنزيل، اذكر العملية واسم العائلة وما حدث عند إعادة المحاولة.
     validations:
       required: true
   - type: textarea
     id: behavior
     attributes:
-      label: النتيجة المتوقعة وما حدث فعليًا · Expected and actual result
-      description: أضف رمز الخطأ إن وجد · Include any error code you saw.
+      label: Expected and actual result · النتيجة المتوقعة وما حدث فعليًا
+      description: Include any error code you saw. · أضف رمز الخطأ إن وجد.
     validations:
       required: true
