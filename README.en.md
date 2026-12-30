@@ -1,7 +1,7 @@
 <p align="center"><img src="Docs/images/hurouf.png" width="86" height="86" alt="Hurouf · حُروف"></p>
 <h1 align="center">Hurouf · حُروف</h1>
 <p align="center"><strong>A font manager for Arabic and Latin type on macOS and Windows</strong></p>
-<p align="center"><a href="README.md"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1">1.10.1 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
+<p align="center"><a href="README.md#arabic"><strong>العربية</strong></a> · <a href="Docs/guide-en.md">User guide</a> · <a href="https://github.com/u7mad/hurouf/releases/tag/v1.10.1-beta.1">1.10.1 Beta 1</a> · <a href="https://github.com/u7mad/hurouf/issues/new/choose">Give feedback</a></p>
 
 Type a headline once to see it across your font collection. Found a typeface in a screenshot? Select a line, compare local matches, then try an English companion and save the pair for your project.
 

@@ -1,6 +1,6 @@
 # المصادر والحقوق · Credits and notices
 
-[العربية](README.md) · [English](README.en.md)
+[العربية](README.md#arabic) · [English](README.en.md)
 
 <div dir="rtl">
 
